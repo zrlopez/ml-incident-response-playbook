@@ -134,7 +134,7 @@ jobs:
           pip-audit --requirement requirements.txt --format json \
             --output pip-audit-report.json || true
 
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         if: always()
         with:
           name: pip-audit-report
@@ -386,7 +386,7 @@ jobs:
             -n auto \
             -v
 
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         if: always()
         with:
           name: coverage-unit
@@ -513,7 +513,7 @@ jobs:
             --cov-fail-under=53 \
             -v
 
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         with:
           name: coverage-integration
           path: coverage-integration.xml
@@ -602,7 +602,7 @@ jobs:
           format: spdx-json
           output-file: sbom-${{ github.sha }}.spdx.json
 
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         with:
           name: sbom-${{ github.sha }}
           path: sbom-${{ github.sha }}.spdx.json
